@@ -35,7 +35,6 @@ class MainActivity : ComponentActivity() {
             ComposeTutorialFromGoogleTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    color = MaterialTheme.colorScheme.background
                 ) {
                     MessageCard(Message("Android", "JetpackCompose"))
                 }
@@ -98,6 +97,16 @@ fun PreviewMessageCard() {
         }
     }
 
+}
+
+@Preview
+@Composable
+fun PreviewDarkThemeMessageCard() {
+    ComposeTutorialFromGoogleTheme(darkTheme = true){
+        Surface {
+            MessageCard(Message("Android", "JetpackCompose"))
+        }
+    }
 }
 
 
