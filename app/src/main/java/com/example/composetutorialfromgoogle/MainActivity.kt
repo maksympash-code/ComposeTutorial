@@ -18,5 +18,20 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
+        setContent {
+            PreviewMessageCard()
+        }
+
     }
+}
+
+@Composable
+fun MessageCard(name: String) {
+    Text("Hello, $name!")
+}
+
+@Preview
+@Composable
+fun PreviewMessageCard() {
+    MessageCard("Maksym")
 }
